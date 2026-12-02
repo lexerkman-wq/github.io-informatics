@@ -1,0 +1,134 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+/* About Me pictures */
+.about-photo {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 12px;
+  border: 3px solid #d9c5e8;
+}
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600;700&family=Lora&display=swap');
+
+/* Main website */
+body {
+  background: linear-gradient(135deg, #102c20, #1d4933);
+  font-family: 'Lora', Georgia, serif;
+  color: #333333;
+  margin: 0;
+  padding: 25px;
+}
+
+/* Christmas heading */
+header {
+  text-align: center;
+  background: #fdfaf3;
+  padding: 35px 20px;
+  border: 3px solid #c9a64b;
+  border-radius: 18px;
+  max-width: 850px;
+  margin: 15px auto 30px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.25);
+}
+
+h1 {
+  color: #a32332;
+  font-family: 'Great Vibes', cursive;
+  font-size: 58px;
+  margin: 5px;
+}
+
+header::after {
+  content: "❄  ✨  🎄  ✨  ❄";
+  display: block;
+  color: #b58b35;
+  font-size: 23px;
+  margin-top: 12px;
+}
+
+.intro {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: #24583b;
+}
+
+/* Section headings */
+h2 {
+  color: #a32332;
+  font-family: 'Playfair Display', serif;
+  border-bottom: 2px solid #d5b65c;
+  padding-bottom: 8px;
+}
+
+/* White content sections */
+.box {
+  background-color: #fffdf8;
+  margin: 22px auto;
+  padding: 24px;
+  max-width: 750px;
+  border: 2px solid #d5b65c;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Text */
+p, li {
+  line-height: 1.8;
+}
+
+/* Pictures */
+.about-photo {
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  display: block;
+  margin: 18px auto;
+  border-radius: 14px;
+  border: 4px solid #24583b;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Links */
+a {
+  color: #a32332;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #24583b;
+}
+
+/* My Work button */
+.work-link {
+  display: inline-block;
+  background-color: #a32332;
+  color: white;
+  padding: 13px 22px;
+  border: 2px solid #d5b65c;
+  border-radius: 10px;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  transition: 0.3s;
+}
+
+.work-link:hover {
+  background-color: #24583b;
+  color: white;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  color: #fffdf8;
+  padding: 20px;
+  font-family: 'Playfair Display', serif;
+}
+

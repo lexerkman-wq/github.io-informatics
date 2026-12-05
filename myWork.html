@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexia's Informatics Portfolio: My Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>My Informatics Work</h1>
+    <p class="intro">Here are some of the projects I created this semester.</p>
+  </header>
+
+  <main>
+
+       <!-- GENERATIVE ART -->
+    <section class="box">
+      <h2>Generative Art: Marmalade Flavor</h2>
+
+      <p>
+        This is my art called Marmalade Flavor. I made it with
+        p5.js by typing code that tells the computer what to draw.
+        I learned that changing just a few numbers can change the
+        whole picture.
+      </p>
+
+      <iframe src="https://editor.p5js.org/aerkman/full/3jPRxomhi"
+              width="600"
+              height="600"
+              title="Marmalade Flavor, generative art made with p5.js">
+      </iframe>
+
+      <p>
+        <a href="https://editor.p5js.org/aerkman/full/3jPRxomhi"
+           target="_blank" rel="noopener noreferrer">
+          Open Marmalade Flavor in a new tab
+        </a>
+      </p>
+    </section>
+  
+
+    <!-- STRUDEL SONG -->
+    <section class="box">
+      <h2>My Music: Strudel Song</h2>
+
+      <p>
+       This is a song I made with code using Strudel. It has
+        chords, a melody, a bass, and a soft beat. I thought it
+        was cool that you can make music just by typing code.
+      </p>
+
+      <p>Click inside the player, then press play.</p>
+
+      <script src="https://unpkg.com/@strudel/repl@latest"></script>
+      <strudel-repl>
+<!--
+setcpm(72)
+
+// CHORD / HARMONY
+$: note("<[0,3,7,10] [5,8,12,15] [3,7,10,14] [7,10,14,17]>")
+  .scale("C4:minor")
+  .sound("gm_epiano1")
+  .attack(.15)
+  .release(1.8)
+  .gain(.38)
+  .room(.65)
+  .roomsize(7)
+
+// MAIN MELODY
+$: note("<0 2 3 5 7 5 3 2>")
+  .scale("C5:minor")
+  .sound("gm_epiano1")
+  .attack(.12)
+  .release(1.2)
+  .gain(.45)
+  .room(.7)
+  .delay(.25)
+
+// HIGH MELODY / COUNTER-MELODY
+$: note("<~ 7 ~ 5 ~ 3 ~ 2>")
+  .scale("C5:minor")
+  .sound("sine")
+  .attack(.25)
+  .release(1.5)
+  .gain(.20)
+  .room(.8)
+
+// BASS
+$: note("<0 ~ 5 ~ 3 ~ 7 ~>")
+  .scale("C2:minor")
+  .sound("sine")
+  .attack(.1)
+  .release(.8)
+  .gain(.22)
+
+// SOFT KICK
+$: s("<bd ~ ~ bd ~ ~>")
+  .gain(.12)
+
+// SOFT SNARE
+$: s("<~ ~ ~ sd ~ ~ ~ sd>")
+  .gain(.06)
+
+// SOFT HI-HAT
+$: s("<hh ~ ~ hh ~ ~ hh ~>")
+  .gain(.04)
+
+// MELODY VARIATION / ENDING
+$: note("<0 2 3 5 7 5 3 2> <3 5 7 8 7 5 3 2>")
+  .scale("C5:minor")
+  .sound("gm_epiano1")
+  .attack(.15)
+  .release(1.3)
+  .gain(.34)
+  .room(.7)
+  .delay(.3)
+-->
+      </strudel-repl>
+
+      <p>
+        <a href="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKc2V0Y3BtKDcyKQoKLy8gQ0hPUkQgLyBIQVJNT05ZCiQ6IG5vdGUoIjxbMCwzLDcsMTBdIFs1LDgsMTIsMTVdIFszLDcsMTAsMTRdIFs3LDEwLDE0LDE3XT4iKQogIC5zY2FsZSgiQzQ6bWlub3IiKQogIC5zb3VuZCgiZ21fZXBpYW5vMSIpCiAgLmF0dGFjayguMTUpCiAgLnJlbGVhc2UoMS44KQogIC5nYWluKC4zOCkKICAucm9vbSguNjUpCiAgLnJvb21zaXplKDcpCgovLyBNQUlOIE1FTE9EWQokOiBub3RlKCI8MCAyIDMgNSA3IDUgMyAyPiIpCiAgLnNjYWxlKCJDNTptaW5vciIpCiAgLnNvdW5kKCJnbV9lcGlhbm8xIikKICAuYXR0YWNrKC4xMikKICAucmVsZWFzZSgxLjIpCiAgLmdhaW4oLjQ1KQogIC5yb29tKC43KQogIC5kZWxheSguMjUpCgovLyBISUdIIE1FTE9EWSAvIENPVU5URVItTUVMT0RZCiQ6IG5vdGUoIjx%2BIDcgfiA1IH4gMyB%2BIDI%2BIikKICAuc2NhbGUoIkM1Om1pbm9yIikKICAuc291bmQoInNpbmUiKQogIC5hdHRhY2soLjI1KQogIC5yZWxlYXNlKDEuNSkKICAuZ2FpbiguMjApCiAgLnJvb20oLjgpCgovLyBCQVNTCiQ6IG5vdGUoIjwwIH4gNSB%2BIDMgfiA3IH4%2BIikKICAuc2NhbGUoIkMyOm1pbm9yIikKICAuc291bmQoInNpbmUiKQogIC5hdHRhY2soLjEpCiAgLnJlbGVhc2UoLjgpCiAgLmdhaW4oLjIyKQoKLy8gU09GVCBLSUNLCiQ6IHMoIjxiZCB%2BIH4gYmQgfiB%2BPiIpCiAgLmdhaW4oLjEyKQoKLy8gU09GVCBTTkFSRQokOiBzKCI8fiB%2BIH4gc2QgfiB%2BIH4gc2Q%2BIikKICAuZ2FpbiguMDYpCgovLyBTT0ZUIEhJLUhBVAokOiBzKCI8aGggfiB%2BIGhoIH4gfiBoaCB%2BPiIpCiAgLmdhaW4oLjA0KQoKLy8gTUVMT0RZIFZBUklBVElPTiAvIEVORElORwokOiBub3RlKCI8MCAyIDMgNSA3IDUgMyAyPiA8MyA1IDcgOCA3IDUgMyAyPiIpCiAgLnNjYWxlKCJDNTptaW5vciIpCiAgLnNvdW5kKCJnbV9lcGlhbm8xIikKICAuYXR0YWNrKC4xNSkKICAucmVsZWFzZSgxLjMpCiAgLmdhaW4oLjM0KQogIC5yb29tKC43KQogIC5kZWxheSguMyk%3D"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open my Strudel song in a new tab
+        </a>
+      </p>
+    </section>
+
+    <!-- R DATA VISUALIZATIONS -->
+    <section class="box">
+      <h2>R Data Visualizations: New Girl</h2>
+
+      <p>
+      For this project I used R to make graphs about New Girl.
+        I looked at the episode ratings and at how often each main
+        character shows up in the episode descriptions. What
+        surprised me was that the ratings go down a lot as the
+        show goes on, but then go back up a little at the end.
+      </p>
+
+      <h3>Episode Ratings</h3>
+      <img src="01_episode_ratings.png"
+           alt="Histogram of New Girl episode ratings from 4 to 8. Most episodes fall between 5.5 and 7.5, with the tallest bar at about 29 episodes between 5.5 and 6, and very few episodes below 5."
+           class="work-image">
+      <p>
+        This histogram shows how many episodes received each rating.
+        Most episodes are rated between about 5.5 and 7.5.
+      </p>
+
+      <h3>Ratings Over Time</h3>
+      <img src="02_ratings_over_time.png"
+           alt="Line graph of New Girl episode ratings across about 146 episodes. Ratings start around 7 to 8, fall to a low near 4.4 around episode 100, then rise to about 7 at the final episode."
+           class="work-image">
+      <p>
+        This line graph follows the rating of every episode in order.
+        Ratings start high, hit their lowest point around episode
+        100, and recover a bit near the end.
+      </p>
+
+      <h3>Characters in Episode Descriptions</h3>
+      <img src="03_summary_words.png"
+           alt="Horizontal bar chart of how many episodes mention each character. Jess is mentioned in about 136 episodes, Schmidt about 121, Nick about 116, and Winston about 105."
+           class="work-image">
+      <p>
+        This bar chart counts how many episode descriptions mention
+        each main character. Jess appears the most, and Winston
+        appears the least.
+      </p>
+    </section>
+
+    <!-- REFLECTION -->
+    <section class="box">
+      <h2>My Reflection</h2>
+
+      <p>
+            This semester I got a lot better at HTML. I had used it a
+        little before, but never this much. Trinket was the hardest
+        part for me because things would break and I didn't know why.
+        Now I feel way more confident making a web page on my own,
+        and I think this class gave me a good start for the rest of
+        my classes. Next, I want to learn how to use code and data
+        for cybersecurity.
+      </p>
+    </section>
+
+    <!-- BACK TO HOME -->
+    <section class="box">
+      <a class="work-link" href="index.html">Back to About Me</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Alexia's Informatics Portfolio</p>
+  </footer>
+
+</body>
+</html>
